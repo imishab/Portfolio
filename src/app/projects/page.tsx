@@ -1,6 +1,5 @@
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import ProfileCard from "@/components/Home/ProfileCard";
+import ProjectList from "@/components/Projects/ProjectList";
 import projects from "@/data/projects.json";
 
 const paginationButtonClass =
@@ -23,63 +22,20 @@ export default function Projects() {
         </div>
 
         <div className="mt-10 lg:mt-14">
-          <div className="grid grid-cols-1 gap-x-6 gap-y-10 md:grid-cols-2">
-            {projects.map((project) => (
-              <div key={project.id}>
-                <div className="relative">
-                  <Link
-                    href={`/projects/${project.id}`}
-                    className="group block overflow-hidden rounded-lg"
-                  >
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="h-full w-full rounded-lg object-cover transition duration-700 group-hover:scale-105"
-                    />
-                  </Link>
-                  <div className="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="inline-flex items-center justify-center gap-2 rounded bg-black px-2 py-1 text-center text-xs leading-none text-white shadow transition hover:bg-primary hover:text-white"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                <div className="mt-6">
-                  <h2 className="text-xl font-medium xl:text-2xl">
-                    <Link
-                      href={`/projects/${project.id}`}
-                      className="inline-block text-dark transition hover:text-primary dark:text-light/70 dark:hover:text-primary"
-                    >
-                      {project.title}
-                    </Link>
-                  </h2>
-                  <p className="mt-2 text-gray-600 dark:text-light/80">
-                    {project.description}
-                  </p>
-                  <ul className="mt-4 flex flex-wrap items-center gap-2">
-                    <li className="text-sm text-muted/50">
-                      {project.url}
-                      {project.comingSoon && " - Coming Soon"}
-                    </li>
-                  </ul>
-                  <a
-                    href={project.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Live preview of ${project.title}`}
-                    className="mt-4 inline-flex items-center gap-2 rounded-lg bg-dark px-4 py-2 text-sm font-semibold text-white transition hover:bg-primary"
-                  >
-                    <span>Live Preview</span>
-                    <ArrowUpRight size={16} />
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
+          <ProjectList
+            projects={projects.map(
+              ({ id, title, image, description, tags, url, href, comingSoon }) => ({
+                id,
+                title,
+                image,
+                description,
+                tags,
+                url,
+                href,
+                comingSoon,
+              })
+            )}
+          />
 
           {/* Pagination */}
           {/* <nav className="mt-10 flex items-center justify-center gap-1.5">
