@@ -55,6 +55,13 @@ export default function Projects() {
               </h4>
             </Link>
           ))}
+          <Link
+            href="/projects"
+            className="flex items-center justify-center gap-2 rounded-lg bg-dark px-6 py-4 text-base font-semibold leading-tight text-white transition hover:bg-primary"
+          >
+            <span>View All Projects</span>
+            <ArrowRight size={20} />
+          </Link>
         </div>
       </div>
     </div>

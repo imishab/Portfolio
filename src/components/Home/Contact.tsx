@@ -17,7 +17,7 @@ export default function Contact() {
         Work Together
       </h2>
       <Link
-        href="contact"
+        href="/contact"
         className="mt-6 inline-flex items-center justify-center gap-2 border-b text-center text-base text-primary transition hover:border-b-primary dark:border-b-muted dark:hover:border-b-primary"
       >
         <span>Let's Talk</span>
