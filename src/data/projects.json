@@ -277,32 +277,78 @@
   },
   {
     "id": "astramedicare",
-    "title": "Astramedicare",
-    "image": "/images/projects/astra.png",
-    "imageWidth": 3776,
-    "imageHeight": 3776,
-    "description": "Astra MediCare in Kozhikode is one of the leading businesses in the Dermatologists. Also known for...",
+    "title": "Astra Medicare",
+    "image": "/images/projects/astra/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A website for a dental and cosmetology clinic in Kozhikode, presenting its dental, facial, hair and skin care.",
     "tags": ["Website"],
-    "url": "www.atramedicare.in",
-    "href": "https://www.atramedicare.in",
+    "url": "astra-new-coral.vercel.app",
+    "href": "https://astra-new-coral.vercel.app",
     "comingSoon": false,
     "category": "Healthcare",
+    "screenshots": [
+      {
+        "src": "/images/projects/astra/1.png",
+        "width": 2880,
+        "height": 1580,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/astra/2.png",
+        "width": 2868,
+        "height": 1560,
+        "caption": "About the clinic"
+      },
+      {
+        "src": "/images/projects/astra/3.png",
+        "width": 2880,
+        "height": 1058,
+        "caption": "Patient testimonials"
+      },
+      {
+        "src": "/images/projects/astra/4.png",
+        "width": 2876,
+        "height": 1354,
+        "caption": "Treatments and services"
+      },
+      {
+        "src": "/images/projects/astra/5.png",
+        "width": 2880,
+        "height": 1334,
+        "caption": "Latest reels"
+      },
+      {
+        "src": "/images/projects/astra/6.png",
+        "width": 2874,
+        "height": 1342,
+        "caption": "Footer and newsletter"
+      }
+    ],
     "overview": [
-      "Astra MediCare is a clinic in Kozhikode offering dermatology, dental care and treatments such as laser hair removal.",
-      "The website introduces the clinic and its services in a calm, warm visual style, and keeps booking a visit or calling the clinic within easy reach."
+      "Astra Medicare is a clinic in Kozhikode that brings dentistry and cosmetology together, from routine checkups and smile correction to facial, hair and skin treatments.",
+      "The website is designed to feel calm and reassuring. Large typography, close-up photography and text that lights up as you scroll introduce the clinic step by step, moving from a dark, cinematic opening to bright, clean sections for its services."
     ],
     "features": [
       {
-        "title": "Appointment booking",
-        "description": "Clear \"Book a Visit\" and \"Schedule Appointment\" actions on the first screen."
+        "title": "Service showcase",
+        "description": "Image-led cards for dental, facial, hair, aligner and skin treatments."
       },
       {
-        "title": "Quick contact",
-        "description": "Phone details in the header and hero, with a separate path for emergencies."
+        "title": "Scroll animations",
+        "description": "Text and images reveal as visitors move down the page, setting an unhurried pace."
       },
       {
-        "title": "Services and blog",
-        "description": "Dedicated sections for the clinic's services and its articles."
+        "title": "Appointment requests",
+        "description": "A \"Get Appointment\" button in the header and a contact form with a choice of service."
+      },
+      {
+        "title": "Testimonials",
+        "description": "Patient stories shown as a playful row of tilted cards."
+      },
+      {
+        "title": "Reels",
+        "description": "A slider that brings the clinic's short videos into the website."
       }
     ]
   },
