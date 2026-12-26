@@ -4,7 +4,7 @@ import ClientZoom from "@/components/ClientZoom";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
-  title: "Mishab - MERN Stack Developer",
+  title: "Mishab - Full Stack Developer",
   description:
     "A Passionate Full-Stack Developer with 4+ years of experience in building scalable web and mobile applications.",
 };
