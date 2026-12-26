@@ -821,6 +821,97 @@
     ]
   },
   {
+    "id": "fitlife",
+    "title": "FitLife",
+    "image": "/images/projects/fitlife/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "An iOS and Android fitness app for workout plans, diet plans and daily progress tracking.",
+    "tags": ["App"],
+    "url": "iOS & Android",
+    "href": "https://apps.apple.com/us/app/fitlife-coach-workout-diet/id6778743886",
+    "appStore": "https://apps.apple.com/us/app/fitlife-coach-workout-diet/id6778743886",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.fitlife_mobile",
+    "comingSoon": false,
+    "category": "Health & Fitness",
+    "screenshots": [
+      {
+        "src": "/images/projects/fitlife/1.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Dashboard"
+      },
+      {
+        "src": "/images/projects/fitlife/2.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Workout calendar"
+      },
+      {
+        "src": "/images/projects/fitlife/3.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Diet plan"
+      },
+      {
+        "src": "/images/projects/fitlife/4.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "AI food scanner"
+      },
+      {
+        "src": "/images/projects/fitlife/5.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Guided workout"
+      },
+      {
+        "src": "/images/projects/fitlife/6.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Workout videos"
+      },
+      {
+        "src": "/images/projects/fitlife/7.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Water intake"
+      },
+      {
+        "src": "/images/projects/fitlife/8.png",
+        "width": 1206,
+        "height": 2140,
+        "caption": "Community"
+      }
+    ],
+    "overview": [
+      "FitLife is a fitness app that brings workouts, nutrition and daily habits together. Members follow a workout schedule and a diet plan prepared by their dietitian, all from their phone.",
+      "The dashboard shows today's workout, tomorrow's session and progress on calories, protein and water. A dark interface with bright green highlights keeps the next action easy to spot."
+    ],
+    "features": [
+      {
+        "title": "Workout plans",
+        "description": "A calendar of scheduled workouts with exercises, sets, reps and video instructions."
+      },
+      {
+        "title": "Diet plans",
+        "description": "Meal plans from a dietitian, with calorie and macronutrient targets and notes."
+      },
+      {
+        "title": "AI food scanner",
+        "description": "Take a photo of a meal to get estimated calories, protein, carbs and fat."
+      },
+      {
+        "title": "Progress tracking",
+        "description": "Log weight and water intake, set goals and look back at past entries."
+      },
+      {
+        "title": "Community",
+        "description": "Share workouts, follow other members, and like or comment on their posts."
+      }
+    ]
+  },
+  {
     "id": "infinite-saudi",
     "title": "Infinite Saudi",
     "image": "/images/projects/infinite/banner.png",
