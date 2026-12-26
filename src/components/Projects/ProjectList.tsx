@@ -21,7 +21,7 @@ type Project = {
 const FILTERS = [
   { label: "All", tags: null },
   { label: "Websites", tags: ["Website"] },
-  { label: "Apps", tags: ["WebApp", "App", "MobileApp"] },
+  { label: "Apps", tags: ["WebApp", "App", "MobileApp", "DesktopApp"] },
 ];
 
 export default function ProjectList({ projects }: { projects: Project[] }) {

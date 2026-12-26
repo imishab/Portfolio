@@ -1020,6 +1020,89 @@
     ]
   },
   {
+    "id": "pacific-desktop",
+    "title": "Pacific Hub Desktop",
+    "image": "/images/projects/pacific-desktop/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "The internal desktop app for Pacific Group, combining HR tools, team chat and company apps.",
+    "tags": ["DesktopApp"],
+    "url": "Internal company app",
+    "comingSoon": false,
+    "internal": true,
+    "category": "Workplace & HR",
+    "screenshots": [
+      {
+        "src": "/images/projects/pacific-desktop/1.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "Dashboard"
+      },
+      {
+        "src": "/images/projects/pacific-desktop/2.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "My apps"
+      },
+      {
+        "src": "/images/projects/pacific-desktop/3.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "Attendance"
+      },
+      {
+        "src": "/images/projects/pacific-desktop/4.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "Team status"
+      },
+      {
+        "src": "/images/projects/pacific-desktop/5.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "AI assistant"
+      },
+      {
+        "src": "/images/projects/pacific-desktop/6.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "Calls"
+      },
+      {
+        "src": "/images/projects/pacific-desktop/7.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "Account settings"
+      }
+    ],
+    "overview": [
+      "Pacific Hub Desktop is the computer version of Pacific Group's internal app. It gives employees and administrators one window for attendance, leave, chat and the company's other tools, and is for company use only.",
+      "The dashboard gives administrators a quick view of who is working, on a break or on leave, with attendance trends below. From the same window, staff can switch to chat, make calls or open other company apps."
+    ],
+    "features": [
+      {
+        "title": "HR dashboard",
+        "description": "Headcount, daily attendance and leave shown as simple cards and charts."
+      },
+      {
+        "title": "Attendance tracking",
+        "description": "Check-in, breaks and shift extensions, with times shown in each employee's own time zone."
+      },
+      {
+        "title": "Team chat and calls",
+        "description": "Direct messages, channels, voice and video calls, with live availability for each team."
+      },
+      {
+        "title": "AI assistant",
+        "description": "A built-in assistant that answers questions from company data and helps write messages."
+      },
+      {
+        "title": "Company apps",
+        "description": "Chat, ERP, website admin and project management tools open from one launcher."
+      }
+    ]
+  },
+  {
     "id": "infinite-saudi",
     "title": "Infinite Saudi",
     "image": "/images/projects/infinite/banner.png",
