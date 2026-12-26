@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import ProjectLinks from "@/components/Projects/ProjectLinks";
 
 type Project = {
   id: string;
@@ -13,6 +13,8 @@ type Project = {
   url: string;
   href: string;
   comingSoon: boolean;
+  appStore?: string;
+  googlePlay?: string;
 };
 
 // A project appears under a filter when it has at least one of its tags.
@@ -109,16 +111,14 @@ export default function ProjectList({ projects }: { projects: Project[] }) {
                   {project.comingSoon && " - Coming Soon"}
                 </li>
               </ul>
-              <a
-                href={project.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Live preview of ${project.title}`}
-                className="mt-4 inline-flex items-center gap-2 rounded-lg bg-dark px-4 py-2 text-sm font-semibold text-white transition hover:bg-primary"
-              >
-                <span>Live Preview</span>
-                <ArrowUpRight size={16} />
-              </a>
+              <div className="mt-4">
+                <ProjectLinks
+                  title={project.title}
+                  href={project.href}
+                  appStore={project.appStore}
+                  googlePlay={project.googlePlay}
+                />
+              </div>
             </div>
           </div>
         ))}

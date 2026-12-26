@@ -24,7 +24,7 @@ export default function Projects() {
         <div className="mt-10 lg:mt-14">
           <ProjectList
             projects={projects.map(
-              ({ id, title, image, description, tags, url, href, comingSoon }) => ({
+              ({
                 id,
                 title,
                 image,
@@ -33,6 +33,19 @@ export default function Projects() {
                 url,
                 href,
                 comingSoon,
+                appStore,
+                googlePlay,
+              }) => ({
+                id,
+                title,
+                image,
+                description,
+                tags,
+                url,
+                href,
+                comingSoon,
+                appStore,
+                googlePlay,
               })
             )}
           />

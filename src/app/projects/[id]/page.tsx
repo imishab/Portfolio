@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import ProfileCard from "@/components/Home/ProfileCard";
 import ProjectGallery from "@/components/Projects/ProjectGallery";
+import ProjectLinks from "@/components/Projects/ProjectLinks";
 import projects from "@/data/projects.json";
 
 type Props = { params: Promise<{ id: string }> };
@@ -57,15 +58,13 @@ export default async function ProjectDetails({ params }: Props) {
           <h1 className="text-3xl font-semibold leading-tight text-dark lg:text-[40px] lg:leading-tight">
             {project.title}
           </h1>
-          <a
+          <ProjectLinks
+            title={project.title}
             href={project.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg bg-dark px-6 py-3 text-base font-semibold leading-tight text-white transition hover:bg-primary"
-          >
-            <span>Live Preview</span>
-            <ArrowUpRight size={20} />
-          </a>
+            appStore={project.appStore}
+            googlePlay={project.googlePlay}
+            size="lg"
+          />
         </div>
 
         <ProjectGallery

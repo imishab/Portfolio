@@ -49,17 +49,27 @@ const arrowClass =
 export default function ProjectGallery({ title, banner, screenshots }: Props) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState(0);
+  const [atEnd, setAtEnd] = useState(screenshots.length <= 1);
+  // Phone screenshots are shown several at a time instead of one per slide.
+  const isPortrait =
+    screenshots.length > 0 && screenshots[0].height > screenshots[0].width;
   // Index into [banner, ...screenshots]; -1 means closed.
   const [openIndex, setOpenIndex] = useState(-1);
 
   const goTo = (index: number) => {
     const track = trackRef.current;
-    track?.scrollTo({ left: index * track.clientWidth, behavior: "smooth" });
+    track?.scrollTo({
+      left: (index * track.scrollWidth) / screenshots.length,
+      behavior: "smooth",
+    });
   };
 
   const handleScroll = () => {
     const track = trackRef.current;
-    if (track) setCurrent(Math.round(track.scrollLeft / track.clientWidth));
+    if (!track) return;
+    const slideWidth = track.scrollWidth / screenshots.length;
+    setCurrent(Math.round(track.scrollLeft / slideWidth));
+    setAtEnd(track.scrollLeft + track.clientWidth >= track.scrollWidth - 2);
   };
 
   return (
@@ -86,7 +96,9 @@ export default function ProjectGallery({ title, banner, screenshots }: Props) {
           <div className="flex items-center justify-between gap-4">
             <h2 className="text-2xl font-medium text-dark">Screenshots</h2>
             <span className="text-sm text-muted">
-              {current + 1} / {screenshots.length}
+              {isPortrait
+                ? `${screenshots.length} screens`
+                : `${current + 1} / ${screenshots.length}`}
             </span>
           </div>
 
@@ -102,15 +114,39 @@ export default function ProjectGallery({ title, banner, screenshots }: Props) {
                   type="button"
                   onClick={() => setOpenIndex(i + 1)}
                   aria-label={`Open ${shot.caption} full screen`}
-                  className="relative aspect-[2880/1570] w-full shrink-0 cursor-zoom-in snap-center"
+                  className={`shrink-0 cursor-zoom-in ${
+                    isPortrait
+                      ? "w-1/2 snap-start px-2 py-4 sm:w-1/3"
+                      : "w-full snap-center"
+                  }`}
                 >
-                  <Image
-                    src={shot.src}
-                    alt={shot.caption}
-                    fill
-                    sizes="(min-width: 1024px) 60vw, 100vw"
-                    className="object-contain"
-                  />
+                  <span
+                    className="relative block w-full"
+                    style={{
+                      aspectRatio: isPortrait
+                        ? `${shot.width} / ${shot.height}`
+                        : "2880 / 1570",
+                    }}
+                  >
+                    <Image
+                      src={shot.src}
+                      alt={shot.caption}
+                      fill
+                      sizes={
+                        isPortrait
+                          ? "(min-width: 1024px) 20vw, 50vw"
+                          : "(min-width: 1024px) 60vw, 100vw"
+                      }
+                      className={`object-contain ${
+                        isPortrait ? "rounded-lg" : ""
+                      }`}
+                    />
+                  </span>
+                  {isPortrait && (
+                    <span className="mt-3 block text-center text-sm text-muted">
+                      {shot.caption}
+                    </span>
+                  )}
                 </button>
               ))}
             </div>
@@ -130,7 +166,7 @@ export default function ProjectGallery({ title, banner, screenshots }: Props) {
             <button
               type="button"
               onClick={() => goTo(current + 1)}
-              disabled={current === screenshots.length - 1}
+              disabled={atEnd}
               aria-label="Next screenshot"
               className={`${arrowClass} right-3`}
             >
@@ -138,23 +174,27 @@ export default function ProjectGallery({ title, banner, screenshots }: Props) {
             </button>
           </div>
 
-          <p className="mt-3 text-center text-sm text-muted">
-            {screenshots[current]?.caption}
-          </p>
-          <div className="mt-3 flex justify-center gap-2">
-            {screenshots.map((shot, i) => (
-              <button
-                key={shot.src}
-                type="button"
-                onClick={() => goTo(i)}
-                aria-label={`Go to screenshot ${i + 1}: ${shot.caption}`}
-                aria-current={i === current}
-                className={`h-2 rounded-full transition-all ${
-                  i === current ? "w-6 bg-primary" : "w-2 !bg-gray-300"
-                }`}
-              />
-            ))}
-          </div>
+          {!isPortrait && (
+            <>
+              <p className="mt-3 text-center text-sm text-muted">
+                {screenshots[current]?.caption}
+              </p>
+              <div className="mt-3 flex justify-center gap-2">
+                {screenshots.map((shot, i) => (
+                  <button
+                    key={shot.src}
+                    type="button"
+                    onClick={() => goTo(i)}
+                    aria-label={`Go to screenshot ${i + 1}: ${shot.caption}`}
+                    aria-current={i === current}
+                    className={`h-2 rounded-full transition-all ${
+                      i === current ? "w-6 bg-primary" : "w-2 !bg-gray-300"
+                    }`}
+                  />
+                ))}
+              </div>
+            </>
+          )}
         </section>
       )}
 

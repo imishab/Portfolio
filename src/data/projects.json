@@ -501,6 +501,109 @@
     ]
   },
   {
+    "id": "flowflex-app",
+    "title": "FlowFlex AI App",
+    "image": "/images/projects/flowflex-app/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "The iOS and Android app for FlowFlex AI, for managing customer conversations on the go.",
+    "tags": ["App"],
+    "url": "iOS & Android",
+    "href": "https://apps.apple.com/us/app/flowflex-ai/id6754638555",
+    "appStore": "https://apps.apple.com/us/app/flowflex-ai/id6754638555",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.flowflex.chatapp",
+    "comingSoon": false,
+    "category": "Messaging & Automation",
+    "screenshots": [
+      {
+        "src": "/images/projects/flowflex-app/5.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Conversations"
+      },
+      {
+        "src": "/images/projects/flowflex-app/6.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Chat"
+      },
+      {
+        "src": "/images/projects/flowflex-app/7.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Attachments"
+      },
+      {
+        "src": "/images/projects/flowflex-app/8.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Message templates"
+      },
+      {
+        "src": "/images/projects/flowflex-app/10.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Folders"
+      },
+      {
+        "src": "/images/projects/flowflex-app/9.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Settings"
+      },
+      {
+        "src": "/images/projects/flowflex-app/2.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Welcome"
+      },
+      {
+        "src": "/images/projects/flowflex-app/3.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Login"
+      },
+      {
+        "src": "/images/projects/flowflex-app/4.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Organisations"
+      },
+      {
+        "src": "/images/projects/flowflex-app/1.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Splash screen"
+      }
+    ],
+    "overview": [
+      "The FlowFlex AI app brings the FlowFlex customer engagement platform to iPhone and Android, so teams can follow and answer WhatsApp conversations away from their desk.",
+      "The app keeps the busiest tasks close at hand. Conversations open first, filters separate assigned and unassigned chats, and everything stays in sync with the FlowFlex web dashboard."
+    ],
+    "features": [
+      {
+        "title": "Real-time chat",
+        "description": "View, reply to and track customer conversations from one inbox."
+      },
+      {
+        "title": "Team assignment",
+        "description": "Assign conversations to teammates and see which chats are open or pending."
+      },
+      {
+        "title": "Attachments and templates",
+        "description": "Send photos, documents, audio, locations and ready-made message templates."
+      },
+      {
+        "title": "Folders",
+        "description": "Group conversations by status or channel to keep a busy inbox organised."
+      },
+      {
+        "title": "Notifications",
+        "description": "Instant alerts when a customer sends a new message."
+      }
+    ]
+  },
+  {
     "id": "dentobees",
     "title": "Dentobees",
     "image": "/images/projects/dentobees/banner.png",
