@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import projects from "@/data/projects.json";
 import recentProjectIds from "@/data/Home/recentprojects.json";
@@ -34,10 +35,12 @@ export default function Projects() {
               className="group block rounded-lg bg-light p-4 dark:bg-dark-2 md:p-6"
             >
               <div className="relative aspect-6/4 overflow-hidden rounded-lg">
-                <img
+                <Image
                   src={project.image}
                   alt=""
-                  className="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105"
+                  fill
+                  sizes="(min-width: 1024px) 25vw, 90vw"
+                  className="object-cover object-top transition duration-700 group-hover:scale-105"
                 />
                 <div className="absolute bottom-4 left-4 flex flex-wrap gap-2">
                   {project.tags.map((tag) => (

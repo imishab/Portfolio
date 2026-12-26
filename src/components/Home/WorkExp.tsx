@@ -1,3 +1,4 @@
+import Image from "next/image";
 import workExperience from "@/data/Home/experience.json";
 
 // Duplicated for seamless infinite scroll
@@ -29,9 +30,11 @@ export default function WorkExp() {
               {/* Company info */}
               <div className="flex min-w-0 flex-1 items-center gap-4">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl  dark:bg-dark-2">
-                  <img
+                  <Image
                     src={item.logo}
                     alt={item.company}
+                    width={40}
+                    height={40}
                     className="h-10 w-10 object-contain"
                   />
                 </div>

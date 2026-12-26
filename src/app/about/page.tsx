@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ProfileCard from "@/components/Home/ProfileCard";
 import aboutData from "@/data/about.json";
 import Link from "next/link";
@@ -6,7 +7,7 @@ export default function About() {
   return (
     <main className="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-6">
       {/* Intro */}
-      <div className="">
+      <div className="hidden lg:block">
         <div className="lg:sticky lg:top-24 lg:self-start">
           <ProfileCard />
         </div>
@@ -72,9 +73,11 @@ export default function About() {
                 key={tool.alt}
                 className="grid h-16 place-content-center rounded-lg bg-light p-3 dark:bg-dark-2 lg:h-20 lg:rounded-2xl lg:p-4"
               >
-                <img
+                <Image
                   src={tool.src}
                   alt={tool.alt}
+                  width={64}
+                  height={64}
                   className={tool.iconClass}
                 />
               </div>
@@ -95,9 +98,11 @@ export default function About() {
               >
                 <div className="flex flex-col gap-4 md:col-span-2 md:flex-row md:items-center md:gap-6">
                   <div className="grid h-10 w-10 shrink-0 place-content-center rounded-lg bg-white transition group-hover:bg-light dark:bg-black dark:group-hover:bg-dark-2">
-                    <img
+                    <Image
                       src={item.icon}
                       alt={item.institution}
+                      width={24}
+                      height={24}
                       className="h-6 w-6 shrink-0"
                     />
                   </div>

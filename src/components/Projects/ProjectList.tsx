@@ -1,12 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 
 type Project = {
   id: string;
   title: string;
   image: string;
+  imageWidth: number;
+  imageHeight: number;
   description: string;
   tags: string[];
   url: string;
@@ -66,17 +69,21 @@ export default function ProjectList({ projects }: { projects: Project[] }) {
       </div>
 
       <div className="grid grid-cols-1 gap-x-6 gap-y-10 md:grid-cols-2">
-        {visibleProjects.map((project) => (
+        {visibleProjects.map((project, index) => (
           <div key={project.id}>
             <div className="relative">
               <Link
                 href={`/projects/${project.id}`}
                 className="group block overflow-hidden rounded-lg"
               >
-                <img
+                <Image
                   src={project.image}
                   alt={project.title}
-                  className="h-full w-full rounded-lg object-cover transition duration-700 group-hover:scale-105"
+                  width={project.imageWidth}
+                  height={project.imageHeight}
+                  sizes="(min-width: 1024px) 30vw, (min-width: 768px) 50vw, 100vw"
+                  loading={index < 2 ? "eager" : "lazy"}
+                  className="h-full w-full rounded-lg bg-light object-cover transition duration-700 group-hover:scale-105"
                 />
               </Link>
               <div className="absolute bottom-4 left-4 flex flex-wrap gap-2">

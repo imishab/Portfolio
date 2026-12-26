@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ProfileCard from "@/components/Home/ProfileCard";
 import achievements from "@/data/achievements.json";
 
@@ -7,7 +8,7 @@ const paginationButtonClass =
 export default function Achievements() {
   return (
     <main className="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-6">
-      <div className="lg:sticky lg:top-24 lg:self-start">
+      <div className="hidden lg:block lg:sticky lg:top-24 lg:self-start">
         <ProfileCard />
       </div>
       <div className="rounded-2xl bg-white p-6 shadow dark:bg-black dark:shadow-dark lg:col-span-2 lg:p-10">
@@ -30,9 +31,12 @@ export default function Achievements() {
                     href="#!"
                     className="group block overflow-hidden rounded-lg shadow-lg"
                   >
-                    <img
+                    <Image
                       src={achievement.image}
                       alt={achievement.title}
+                      width={1200}
+                      height={850}
+                      sizes="(min-width: 1024px) 30vw, (min-width: 768px) 50vw, 100vw"
                       className="h-full w-full rounded-lg object-cover transition duration-700 group-hover:scale-105"
                     />
                   </a>

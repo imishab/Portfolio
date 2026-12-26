@@ -1,3 +1,4 @@
+import Image from "next/image";
 const expertAreas = [
   { name: "NextJS", icon: "/images/icons/nextjs.png" },
   { name: "Swift", icon: "/images/icons/swift.png" },
@@ -15,9 +16,11 @@ export default function ExpertArea() {
         {expertAreas.map((item) => (
           <div key={item.name} className="text-center">
             <div className="grid place-content-center rounded-lg bg-light p-3 dark:bg-dark-2">
-              <img
+              <Image
                 src={item.icon}
                 alt={item.name}
+                width={40}
+                height={40}
                 className="h-10 w-10 object-contain"
               />
             </div>

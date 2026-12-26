@@ -48,7 +48,7 @@ export default async function ProjectDetails({ params }: Props) {
 
   return (
     <main className="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-6">
-      <div className="lg:sticky lg:top-24 lg:self-start">
+      <div className="hidden lg:block lg:sticky lg:top-24 lg:self-start">
         <ProfileCard />
       </div>
 

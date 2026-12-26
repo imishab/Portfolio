@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { PhoneCall, Copy, Linkedin, Github, Instagram } from "lucide-react";
 import { useState } from "react";
@@ -20,7 +21,15 @@ export default function ProfileCard() {
   return (
     <div className="rounded-2xl bg-white p-6 shadow transition-shadow hover:shadow-lg dark:bg-black dark:shadow-dark">
       <div className="aspect-square overflow-hidden rounded-lg bg-light  text-center dark:bg-dark-2">
-        <img src="/images/me1.jpg" alt="Mishab" className="h-full w-full object-cover object-[50%_60%]" />
+        <Image
+          src="/images/me1.jpg"
+          alt="Mishab"
+          width={2256}
+          height={2820}
+          sizes="(min-width: 1024px) 30vw, 100vw"
+          loading="eager"
+          className="h-full w-full object-cover object-[50%_60%]"
+        />
       </div>
       <div className="mt-6">
         <h3 className="text-2xl font-semibold dark:text-light">I'm Mishab 👋</h3>
