@@ -501,6 +501,83 @@
     ]
   },
   {
+    "id": "dentobees",
+    "title": "Dentobees",
+    "image": "/images/projects/dentobees/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A website for a dental software platform that connects clinics, labs and patients in one ecosystem.",
+    "tags": ["Website"],
+    "url": "www.dentobees.com",
+    "href": "https://www.dentobees.com",
+    "comingSoon": false,
+    "category": "Healthcare & SaaS",
+    "screenshots": [
+      {
+        "src": "/images/projects/dentobees/1.png",
+        "width": 2880,
+        "height": 1634,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/dentobees/2.png",
+        "width": 2880,
+        "height": 1476,
+        "caption": "What is Dentobees?"
+      },
+      {
+        "src": "/images/projects/dentobees/3.png",
+        "width": 2860,
+        "height": 1444,
+        "caption": "The problem it solves"
+      },
+      {
+        "src": "/images/projects/dentobees/4.png",
+        "width": 2880,
+        "height": 1314,
+        "caption": "Products menu"
+      },
+      {
+        "src": "/images/projects/dentobees/5.png",
+        "width": 2872,
+        "height": 1390,
+        "caption": "The dental ecosystem"
+      },
+      {
+        "src": "/images/projects/dentobees/6.png",
+        "width": 2880,
+        "height": 1336,
+        "caption": "Connected patient journey"
+      }
+    ],
+    "overview": [
+      "Dentobees is a software platform for dental clinics and labs. It brings practice management, lab work, HR, CRM and a patient app together, so every team works with the same information.",
+      "The website turns a large product into a clear story. It starts with the everyday problems a clinic faces, shows how the connected system solves them, then guides visitors to the right product or a free demo. Fresh greens, dark contrast sections and gentle motion keep it modern and easy to follow."
+    ],
+    "features": [
+      {
+        "title": "Product menu",
+        "description": "A rich navigation menu that introduces each product with an icon and a one-line summary."
+      },
+      {
+        "title": "Ecosystem explorer",
+        "description": "Tabs group the platform into clinical operations, business operations and growth."
+      },
+      {
+        "title": "Patient journey",
+        "description": "An eight-step visual that follows a patient from booking an appointment to the follow-up."
+      },
+      {
+        "title": "Feature pages",
+        "description": "Dedicated pages for topics such as appointments, charting, billing and WhatsApp integration."
+      },
+      {
+        "title": "Demo booking",
+        "description": "\"Book A Free Demo\" and \"Watch demo\" actions that stay within easy reach."
+      }
+    ]
+  },
+  {
     "id": "forskor",
     "title": "Forskor Restaurent",
     "image": "/images/projects/forksor.png",
