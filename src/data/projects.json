@@ -578,6 +578,107 @@
     ]
   },
   {
+    "id": "infinite-saudi",
+    "title": "Infinite Saudi",
+    "image": "/images/projects/infinite/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "An online store for a Riyadh supplier of corporate gifts and uniforms, built around quote requests.",
+    "tags": ["Website"],
+    "url": "www.infinitesaudi.com",
+    "href": "https://infinitesaudi.com",
+    "comingSoon": false,
+    "category": "E-commerce",
+    "screenshots": [
+      {
+        "src": "/images/projects/infinite/1.png",
+        "width": 2880,
+        "height": 1570,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/infinite/2.png",
+        "width": 2878,
+        "height": 1136,
+        "caption": "Featured collections"
+      },
+      {
+        "src": "/images/projects/infinite/3.png",
+        "width": 2880,
+        "height": 1576,
+        "caption": "Featured products"
+      },
+      {
+        "src": "/images/projects/infinite/4.png",
+        "width": 2862,
+        "height": 1556,
+        "caption": "Product listing"
+      },
+      {
+        "src": "/images/projects/infinite/5.png",
+        "width": 2874,
+        "height": 1560,
+        "caption": "Product details"
+      },
+      {
+        "src": "/images/projects/infinite/6.png",
+        "width": 2880,
+        "height": 1570,
+        "caption": "Shopping cart"
+      },
+      {
+        "src": "/images/projects/infinite/7.png",
+        "width": 2872,
+        "height": 1568,
+        "caption": "Enquiry form"
+      },
+      {
+        "src": "/images/projects/infinite/8.png",
+        "width": 2876,
+        "height": 1564,
+        "caption": "Product catalogues"
+      },
+      {
+        "src": "/images/projects/infinite/9.png",
+        "width": 2852,
+        "height": 1554,
+        "caption": "Category menu"
+      },
+      {
+        "src": "/images/projects/infinite/10.png",
+        "width": 2866,
+        "height": 1578,
+        "caption": "Newsletter and footer"
+      }
+    ],
+    "overview": [
+      "Infinite Trading Company supplies promotional gifts, uniforms and hotel amenities to businesses in Riyadh, Saudi Arabia.",
+      "The website works like an online store, but is designed for business orders. Buyers browse a catalogue of more than 1,000 products, choose options such as printing and quantity, then send their cart as an enquiry and receive a quote instead of paying online."
+    ],
+    "features": [
+      {
+        "title": "Large product catalogue",
+        "description": "Categories, search, sorting and a choice of grid or list views make it easy to narrow down the range."
+      },
+      {
+        "title": "Quote-based checkout",
+        "description": "A three-step flow takes buyers from cart to contact details to a submitted enquiry."
+      },
+      {
+        "title": "Product options",
+        "description": "Product pages show specifications, printing options and quantity in one place."
+      },
+      {
+        "title": "Interactive catalogues",
+        "description": "Collections open in a 3D flipbook viewer or download as a PDF."
+      },
+      {
+        "title": "English and Arabic",
+        "description": "Visitors can switch the store to Arabic from the header."
+      }
+    ]
+  },
+  {
     "id": "forskor",
     "title": "Forskor Restaurent",
     "image": "/images/projects/forksor.png",
