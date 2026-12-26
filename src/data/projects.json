@@ -681,6 +681,85 @@
     ]
   },
   {
+    "id": "dentobees-app",
+    "title": "Dentobees App",
+    "image": "/images/projects/dentobees-app/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "The iOS and Android app for Dentobees, for running a dental clinic from a phone.",
+    "tags": ["App"],
+    "url": "iOS & Android",
+    "href": "https://apps.apple.com/in/app/dentobees/id6756294206",
+    "appStore": "https://apps.apple.com/in/app/dentobees/id6756294206",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.dentobees.doctors",
+    "comingSoon": false,
+    "category": "Healthcare & SaaS",
+    "screenshots": [
+      {
+        "src": "/images/projects/dentobees-app/2.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Dashboard"
+      },
+      {
+        "src": "/images/projects/dentobees-app/3.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Tooth chart"
+      },
+      {
+        "src": "/images/projects/dentobees-app/4.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Examination and diagnosis"
+      },
+      {
+        "src": "/images/projects/dentobees-app/6.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Treatment plans"
+      },
+      {
+        "src": "/images/projects/dentobees-app/5.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Login"
+      },
+      {
+        "src": "/images/projects/dentobees-app/1.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Splash screen"
+      }
+    ],
+    "overview": [
+      "The Dentobees app puts dental clinic management on iPhone and Android. Dentists and staff can handle appointments, patient records, treatment and billing in one place.",
+      "The day starts on a dashboard with appointments, check-ins, billing and payments. From there, a dentist can start a consultation, mark teeth on an interactive chart, record a diagnosis and build a treatment plan."
+    ],
+    "features": [
+      {
+        "title": "Appointments",
+        "description": "Book, reschedule and check in patients, with daily, weekly and calendar views."
+      },
+      {
+        "title": "Interactive tooth chart",
+        "description": "Select teeth on child, mixed or adult charts to record findings for each one."
+      },
+      {
+        "title": "Treatment plans",
+        "description": "Suggested diagnoses and treatments speed up planning, and each treatment shows its status."
+      },
+      {
+        "title": "Billing and payments",
+        "description": "Create invoices, collect payments and keep track of outstanding balances."
+      },
+      {
+        "title": "Teams and branches",
+        "description": "Manage staff roles and switch between clinic branches."
+      }
+    ]
+  },
+  {
     "id": "infinite-saudi",
     "title": "Infinite Saudi",
     "image": "/images/projects/infinite/banner.png",
