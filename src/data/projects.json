@@ -943,6 +943,83 @@
     ]
   },
   {
+    "id": "pacific-app",
+    "title": "Pacific Hub",
+    "image": "/images/projects/pacific-app/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "An internal mobile app that gives Pacific Group staff one place for work tools, chat and leave.",
+    "tags": ["App"],
+    "url": "Internal company app",
+    "comingSoon": false,
+    "internal": true,
+    "category": "Workplace & HR",
+    "screenshots": [
+      {
+        "src": "/images/projects/pacific-app/1.jpg",
+        "width": 1268,
+        "height": 2756,
+        "caption": "Home"
+      },
+      {
+        "src": "/images/projects/pacific-app/2.jpg",
+        "width": 1268,
+        "height": 2756,
+        "caption": "Chats"
+      },
+      {
+        "src": "/images/projects/pacific-app/3.jpg",
+        "width": 1268,
+        "height": 2756,
+        "caption": "AI assistant"
+      },
+      {
+        "src": "/images/projects/pacific-app/4.jpg",
+        "width": 1268,
+        "height": 2756,
+        "caption": "Apps"
+      },
+      {
+        "src": "/images/projects/pacific-app/5.jpg",
+        "width": 1268,
+        "height": 2756,
+        "caption": "Leave"
+      },
+      {
+        "src": "/images/projects/pacific-app/6.jpg",
+        "width": 1268,
+        "height": 2756,
+        "caption": "Calls"
+      }
+    ],
+    "overview": [
+      "Pacific Hub is the internal app for Pacific Group and its companies. It brings the tools employees use every day into one place. As a private company app, it is not listed in public app stores.",
+      "The home screen covers the start of a working day, with check-in, work apps and employee details. Built-in chat and calls connect teams across companies, and an AI assistant answers questions using company data."
+    ],
+    "features": [
+      {
+        "title": "Attendance check-in",
+        "description": "Employees check in from the home screen, which also shows when work starts."
+      },
+      {
+        "title": "App launcher",
+        "description": "Company tools such as chat, ERP and project management open from one screen."
+      },
+      {
+        "title": "Chat and calls",
+        "description": "Direct messages, channels, threads and voice calls, organised by company."
+      },
+      {
+        "title": "AI assistant",
+        "description": "A chat assistant that looks up company information, such as the latest quote."
+      },
+      {
+        "title": "Leave management",
+        "description": "A leave calendar and requests, with counts for pending and confirmed leave."
+      }
+    ]
+  },
+  {
     "id": "infinite-saudi",
     "title": "Infinite Saudi",
     "image": "/images/projects/infinite/banner.png",
@@ -1040,68 +1117,6 @@
       {
         "title": "English and Arabic",
         "description": "Visitors can switch the store to Arabic from the header."
-      }
-    ]
-  },
-  {
-    "id": "forskor",
-    "title": "Forskor Restaurent",
-    "image": "/images/projects/forksor.png",
-    "imageWidth": 3776,
-    "imageHeight": 3776,
-    "description": "Forskor Restaurant is a F&B-Casual Dining outlet located in the heart of the Bangalore city.",
-    "tags": ["WebApp"],
-    "url": "www.forksor.in",
-    "href": "https://www.forksor.in",
-    "comingSoon": false,
-    "category": "Food & Beverage",
-    "overview": [
-      "Forskor is a casual dining cafe and kitchen located in the heart of Bangalore city.",
-      "This mobile-first web app brings its menu to the phone, so customers can search for food, browse by category and add dishes to their cart."
-    ],
-    "features": [
-      {
-        "title": "Menu browsing",
-        "description": "Food search, top categories and veg / non-veg filters for finding a dish quickly."
-      },
-      {
-        "title": "Cart",
-        "description": "Prices and an add-to-cart button on every item, straight from the menu."
-      },
-      {
-        "title": "OTP login",
-        "description": "Customers sign in with a one-time code sent to their phone, or with a password."
-      }
-    ]
-  },
-  {
-    "id": "cospace",
-    "title": "CoSpace",
-    "image": "/images/projects/cospace.png",
-    "imageWidth": 3776,
-    "imageHeight": 3776,
-    "description": "CoSpace is more than just a co-working platform; it's your one-stop destination for...",
-    "tags": ["Website"],
-    "url": "www.cospaceforyou.in",
-    "href": "https://www.cospaceforyou.in",
-    "comingSoon": true,
-    "category": "Co-working",
-    "overview": [
-      "CoSpace is more than just a co-working platform; it's your one-stop destination for finding and booking the perfect workspace to suit your unique needs.",
-      "Visitors can search the available workspaces and compare them by type, price and free seats before choosing where to work."
-    ],
-    "features": [
-      {
-        "title": "Workspace search",
-        "description": "A prominent search bar for finding a suitable workspace."
-      },
-      {
-        "title": "Dedicated and hot desks",
-        "description": "Listings for different ways of working, each with its photo and price."
-      },
-      {
-        "title": "Seat availability",
-        "description": "The number of available seats is shown on every listing."
       }
     ]
   }

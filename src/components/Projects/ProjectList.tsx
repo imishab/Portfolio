@@ -11,7 +11,7 @@ type Project = {
   description: string;
   tags: string[];
   url: string;
-  href: string;
+  href?: string;
   comingSoon: boolean;
   appStore?: string;
   googlePlay?: string;

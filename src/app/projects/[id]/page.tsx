@@ -36,7 +36,14 @@ export default async function ProjectDetails({ params }: Props) {
   const details = [
     { label: "Category", value: project.category },
     { label: "Type", value: project.tags.join(", ") },
-    { label: "Status", value: project.comingSoon ? "Coming Soon" : "Live" },
+    {
+      label: "Status",
+      value: project.comingSoon
+        ? "Coming Soon"
+        : project.internal
+          ? "Internal use"
+          : "Live",
+    },
   ];
 
   return (

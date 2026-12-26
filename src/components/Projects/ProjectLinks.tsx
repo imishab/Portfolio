@@ -2,13 +2,14 @@ import { ArrowUpRight } from "lucide-react";
 
 type Props = {
   title: string;
-  href: string;
+  href?: string;
   appStore?: string;
   googlePlay?: string;
   size?: "sm" | "lg";
 };
 
 // Apps link to their stores; everything else gets a single "Live Preview".
+// Internal projects have no public link, so nothing is shown.
 export default function ProjectLinks({
   title,
   href,
@@ -21,6 +22,8 @@ export default function ProjectLinks({
     { label: "Google Play", href: googlePlay },
   ].filter((link) => link.href);
   const links = stores.length > 0 ? stores : [{ label: "Live Preview", href }];
+
+  if (!links[0].href) return null;
 
   return (
     <div className="flex flex-wrap gap-2">
