@@ -353,6 +353,77 @@
     ]
   },
   {
+    "id": "thenga-pongu",
+    "title": "Thenga Pongu",
+    "image": "/images/projects/pongu/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A product website for a Kerala food brand, introducing fresh sprouted coconut to a wider audience.",
+    "tags": ["Website"],
+    "url": "new-pongu.vercel.app",
+    "href": "https://new-pongu.vercel.app",
+    "comingSoon": false,
+    "category": "Food & Beverage",
+    "screenshots": [
+      {
+        "src": "/images/projects/pongu/1.png",
+        "width": 2880,
+        "height": 1640,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/pongu/2.png",
+        "width": 2880,
+        "height": 1638,
+        "caption": "Product packaging"
+      },
+      {
+        "src": "/images/projects/pongu/3.png",
+        "width": 2880,
+        "height": 1638,
+        "caption": "Product introduction"
+      },
+      {
+        "src": "/images/projects/pongu/4.png",
+        "width": 2880,
+        "height": 1640,
+        "caption": "Product range"
+      },
+      {
+        "src": "/images/projects/pongu/5.png",
+        "width": 2862,
+        "height": 1626,
+        "caption": "Order prompt and footer"
+      }
+    ],
+    "overview": [
+      "Thenga Pongu, by Sacoba Pvt Ltd, is a Kerala brand selling sprouted coconut and coconut apple, the soft, naturally sweet kernel that forms inside a coconut as it sprouts.",
+      "Many visitors will be new to the product, so the website works as a story as much as a shop window. Clean white space, earthy browns and large product imagery lead them from the coconut palm to the finished pack, then on to the product range."
+    ],
+    "features": [
+      {
+        "title": "Scroll-led story",
+        "description": "Four stages follow the coconut from the palm to the opened pongu as visitors scroll."
+      },
+      {
+        "title": "Product showcase",
+        "description": "Large packaging visuals with short, clear highlights about what is inside."
+      },
+      {
+        "title": "Product range",
+        "description": "Whole sprouted coconuts, ready-to-eat coconut apple, and bulk and gift orders, each with its own card."
+      },
+      {
+        "title": "Helpful FAQ",
+        "description": "Answers on taste, storage and how to eat it, for people trying coconut apple for the first time."
+      },
+      {
+        "title": "Brand-led design",
+        "description": "Colours, textures and illustrations drawn from the coconut and the product's packaging."
+      }
+    ]
+  },
+  {
     "id": "forskor",
     "title": "Forskor Restaurent",
     "image": "/images/projects/forksor.png",
