@@ -775,22 +775,53 @@
     "category": "Health & Fitness",
     "screenshots": [
       {
-        "src": "/images/projects/wam-app/1.png",
+        "src": "/images/projects/wam-app/7.png",
         "width": 1284,
         "height": 2778,
-        "caption": "Home screen"
+        "caption": "Your journey"
       },
       {
-        "src": "/images/projects/wam-app/2.png",
+        "src": "/images/projects/wam-app/8.png",
         "width": 1284,
         "height": 2778,
         "caption": "Live progress"
       },
+    
       {
         "src": "/images/projects/wam-app/3.png",
-        "width": 1284,
-        "height": 2778,
-        "caption": "Challenge map"
+        "width": 1242,
+        "height": 2688,
+        "caption": "Home screen"
+      },
+      {
+        "src": "/images/projects/wam-app/4.png",
+        "width": 1242,
+        "height": 2688,
+        "caption": "Today's progress"
+      },
+      {
+        "src": "/images/projects/wam-app/5.png",
+        "width": 1242,
+        "height": 2688,
+        "caption": "Route map"
+      },
+      {
+        "src": "/images/projects/wam-app/6.png",
+        "width": 1242,
+        "height": 2688,
+        "caption": "Settings"
+      },
+      {
+        "src": "/images/projects/wam-app/2.png",
+        "width": 1242,
+        "height": 2688,
+        "caption": "Sign in"
+      },
+      {
+        "src": "/images/projects/wam-app/1.png",
+        "width": 1242,
+        "height": 2688,
+        "caption": "Splash screen"
       }
     ],
     "overview": [
