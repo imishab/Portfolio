@@ -5,8 +5,28 @@
     "image": "/images/projects/dripside-2.png",
     "description": "An artist-support platform enabling creators to sell their designs on customizable products like t-shirts.",
     "tags": ["Website"],
-    "url": "www.dripside.in - Coming Soon",
-    "href": "https://www.dripside.in"
+    "url": "www.dripside.in",
+    "href": "https://www.dripside.in",
+    "comingSoon": true,
+    "category": "Fashion & E-commerce",
+    "overview": [
+      "Dripside is a collaborative effort between the brand and artists, committed to supporting creative growth. Creators can put their designs on customizable products like t-shirts and sell them through the platform.",
+      "The site pairs a bold, editorial storefront with a drag-and-drop design editor, bringing artists and the people who admire their work together in one place."
+    ],
+    "features": [
+      {
+        "title": "Dripside Editor",
+        "description": "Drag a design onto a garment, then position and resize it directly on the product preview."
+      },
+      {
+        "title": "Featured products",
+        "description": "A clean product grid that keeps the focus on the clothing."
+      },
+      {
+        "title": "Artist collaborations",
+        "description": "Dedicated brand and artist sections that put creators at the front of the story."
+      }
+    ]
   },
   {
     "id": "astramedicare",
@@ -15,7 +35,27 @@
     "description": "Astra MediCare in Kozhikode is one of the leading businesses in the Dermatologists. Also known for...",
     "tags": ["Website"],
     "url": "www.atramedicare.in",
-    "href": "https://www.atramedicare.in"
+    "href": "https://www.atramedicare.in",
+    "comingSoon": false,
+    "category": "Healthcare",
+    "overview": [
+      "Astra MediCare is a clinic in Kozhikode offering dermatology, dental care and treatments such as laser hair removal.",
+      "The website introduces the clinic and its services in a calm, warm visual style, and keeps booking a visit or calling the clinic within easy reach."
+    ],
+    "features": [
+      {
+        "title": "Appointment booking",
+        "description": "Clear \"Book a Visit\" and \"Schedule Appointment\" actions on the first screen."
+      },
+      {
+        "title": "Quick contact",
+        "description": "Phone details in the header and hero, with a separate path for emergencies."
+      },
+      {
+        "title": "Services and blog",
+        "description": "Dedicated sections for the clinic's services and its articles."
+      }
+    ]
   },
   {
     "id": "forskor",
@@ -24,7 +64,27 @@
     "description": "Forskor Restaurant is a F&B-Casual Dining outlet located in the heart of the Bangalore city.",
     "tags": ["WebApp"],
     "url": "www.forksor.in",
-    "href": "https://www.forksor.in"
+    "href": "https://www.forksor.in",
+    "comingSoon": false,
+    "category": "Food & Beverage",
+    "overview": [
+      "Forskor is a casual dining cafe and kitchen located in the heart of Bangalore city.",
+      "This mobile-first web app brings its menu to the phone, so customers can search for food, browse by category and add dishes to their cart."
+    ],
+    "features": [
+      {
+        "title": "Menu browsing",
+        "description": "Food search, top categories and veg / non-veg filters for finding a dish quickly."
+      },
+      {
+        "title": "Cart",
+        "description": "Prices and an add-to-cart button on every item, straight from the menu."
+      },
+      {
+        "title": "OTP login",
+        "description": "Customers sign in with a one-time code sent to their phone, or with a password."
+      }
+    ]
   },
   {
     "id": "cospace",
@@ -32,7 +92,27 @@
     "image": "/images/projects/cospace.png",
     "description": "CoSpace is more than just a co-working platform; it's your one-stop destination for...",
     "tags": ["Website"],
-    "url": "www.cospaceforyou.in - Coming Soon",
-    "href": "https://www.cospaceforyou.in"
+    "url": "www.cospaceforyou.in",
+    "href": "https://www.cospaceforyou.in",
+    "comingSoon": true,
+    "category": "Co-working",
+    "overview": [
+      "CoSpace is more than just a co-working platform; it's your one-stop destination for finding and booking the perfect workspace to suit your unique needs.",
+      "Visitors can search the available workspaces and compare them by type, price and free seats before choosing where to work."
+    ],
+    "features": [
+      {
+        "title": "Workspace search",
+        "description": "A prominent search bar for finding a suitable workspace."
+      },
+      {
+        "title": "Dedicated and hot desks",
+        "description": "Listings for different ways of working, each with its photo and price."
+      },
+      {
+        "title": "Seat availability",
+        "description": "The number of available seats is shown on every listing."
+      }
+    ]
   }
 ]

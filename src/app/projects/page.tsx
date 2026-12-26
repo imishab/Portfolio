@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ProfileCard from "@/components/Home/ProfileCard";
 import projects from "@/data/projects.json";
 
@@ -25,8 +26,8 @@ export default function Projects() {
             {projects.map((project) => (
               <div key={project.id}>
                 <div className="relative">
-                  <a
-                    href={project.href}
+                  <Link
+                    href={`/projects/${project.id}`}
                     className="group block overflow-hidden rounded-lg"
                   >
                     <img
@@ -34,7 +35,7 @@ export default function Projects() {
                       alt={project.title}
                       className="h-full w-full rounded-lg object-cover transition duration-700 group-hover:scale-105"
                     />
-                  </a>
+                  </Link>
                   <div className="absolute bottom-4 left-4 flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
                       <span
@@ -48,18 +49,21 @@ export default function Projects() {
                 </div>
                 <div className="mt-6">
                   <h2 className="text-xl font-medium xl:text-2xl">
-                    <a
-                      href={project.href}
+                    <Link
+                      href={`/projects/${project.id}`}
                       className="inline-block text-dark transition hover:text-primary dark:text-light/70 dark:hover:text-primary"
                     >
                       {project.title}
-                    </a>
+                    </Link>
                   </h2>
                   <p className="mt-2 text-gray-600 dark:text-light/80">
                     {project.description}
                   </p>
                   <ul className="mt-4 flex flex-wrap items-center gap-2">
-                    <li className="text-sm text-muted/50">{project.url}</li>
+                    <li className="text-sm text-muted/50">
+                      {project.url}
+                      {project.comingSoon && " - Coming Soon"}
+                    </li>
                   </ul>
                 </div>
               </div>
