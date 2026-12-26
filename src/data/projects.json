@@ -63,6 +63,71 @@
     ]
   },
   {
+    "id": "dua-umrah",
+    "title": "Dua Umrah",
+    "image": "/images/projects/dua/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A bilingual website for a Riyadh-based Umrah and Ziyarah travel company, from packages to pilgrim guidance.",
+    "tags": ["Website"],
+    "url": "www.duaumrah.com",
+    "href": "https://www.duaumrah.com",
+    "comingSoon": false,
+    "category": "Travel & Pilgrimage",
+    "screenshots": [
+      {
+        "src": "/images/projects/dua/1.png",
+        "width": 2880,
+        "height": 1648,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/dua/2.png",
+        "width": 2878,
+        "height": 1436,
+        "caption": "About the company"
+      },
+      {
+        "src": "/images/projects/dua/3.png",
+        "width": 2880,
+        "height": 1456,
+        "caption": "Travel packages"
+      },
+      {
+        "src": "/images/projects/dua/4.png",
+        "width": 2878,
+        "height": 1396,
+        "caption": "Pilgrim testimonials"
+      }
+    ],
+    "overview": [
+      "Dua Umrah Ziyarah is a travel company in Riyadh, Saudi Arabia, that organises Umrah journeys and visits to the sacred sites of Makkah and Madinah.",
+      "The website gives pilgrims one place to compare packages, learn how Umrah is performed, explore the places they will visit and get in touch with the team. Full-width photography and a black and gold palette set a calm, respectful tone, while clear calls to action keep the next step easy to find."
+    ],
+    "features": [
+      {
+        "title": "Packages and services",
+        "description": "Premium, Economy and Express Umrah packages, plus visa assistance and airline ticketing, each with its own details page."
+      },
+      {
+        "title": "English and Arabic",
+        "description": "A language switch in the header lets visitors choose between English and Arabic."
+      },
+      {
+        "title": "Umrah guidance",
+        "description": "A step-by-step guide to performing Umrah, from Ihram and Tawaf to Sa'ee and Halq."
+      },
+      {
+        "title": "Places to visit",
+        "description": "Pages that introduce Makkah and other significant sites, with their history and meaning."
+      },
+      {
+        "title": "Consultation and WhatsApp",
+        "description": "A free consultation form and a WhatsApp button that stays on screen for quick questions."
+      }
+    ]
+  },
+  {
     "id": "astramedicare",
     "title": "Astramedicare",
     "image": "/images/projects/astra.png",
