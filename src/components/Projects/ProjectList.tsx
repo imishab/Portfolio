@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import ProjectLinks from "@/components/Projects/ProjectLinks";
 
 type Project = {
   id: string;
@@ -11,10 +10,7 @@ type Project = {
   description: string;
   tags: string[];
   url: string;
-  href?: string;
   comingSoon: boolean;
-  appStore?: string;
-  googlePlay?: string;
 };
 
 // A project appears under a filter when it has at least one of its tags.
@@ -112,14 +108,6 @@ export default function ProjectList({ projects }: { projects: Project[] }) {
                   {project.comingSoon && " - Coming Soon"}
                 </li>
               </ul>
-              <div className="mt-4">
-                <ProjectLinks
-                  title={project.title}
-                  href={project.href}
-                  appStore={project.appStore}
-                  googlePlay={project.googlePlay}
-                />
-              </div>
             </div>
           </div>
         ))}
