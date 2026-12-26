@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import ProfileCard from "@/components/Home/ProfileCard";
 import projects from "@/data/projects.json";
 
@@ -65,6 +66,16 @@ export default function Projects() {
                       {project.comingSoon && " - Coming Soon"}
                     </li>
                   </ul>
+                  <a
+                    href={project.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Live preview of ${project.title}`}
+                    className="mt-4 inline-flex items-center gap-2 rounded-lg bg-dark px-4 py-2 text-sm font-semibold text-white transition hover:bg-primary"
+                  >
+                    <span>Live Preview</span>
+                    <ArrowUpRight size={16} />
+                  </a>
                 </div>
               </div>
             ))}

@@ -57,17 +57,15 @@ export default async function ProjectDetails({ params }: Props) {
           <h1 className="text-3xl font-semibold leading-tight text-dark lg:text-[40px] lg:leading-tight">
             {project.title}
           </h1>
-          {!project.comingSoon && (
-            <a
-              href={project.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-dark px-6 py-3 text-base font-semibold leading-tight text-white transition hover:bg-primary"
-            >
-              <span>Visit Website</span>
-              <ArrowUpRight size={20} />
-            </a>
-          )}
+          <a
+            href={project.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg bg-dark px-6 py-3 text-base font-semibold leading-tight text-white transition hover:bg-primary"
+          >
+            <span>Live Preview</span>
+            <ArrowUpRight size={20} />
+          </a>
         </div>
 
         <Image
