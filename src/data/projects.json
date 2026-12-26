@@ -760,6 +760,67 @@
     ]
   },
   {
+    "id": "wam-app",
+    "title": "Walkamile",
+    "image": "/images/projects/wam-app/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "An iOS and Android walking app that turns daily steps into progress on virtual challenges.",
+    "tags": ["App"],
+    "url": "iOS & Android",
+    "href": "https://apps.apple.com/in/app/wam-walkamile/id6780835420",
+    "appStore": "https://apps.apple.com/in/app/wam-walkamile/id6780835420",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.run.walkamile",
+    "comingSoon": false,
+    "category": "Health & Fitness",
+    "screenshots": [
+      {
+        "src": "/images/projects/wam-app/1.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Home screen"
+      },
+      {
+        "src": "/images/projects/wam-app/2.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Live progress"
+      },
+      {
+        "src": "/images/projects/wam-app/3.png",
+        "width": 1284,
+        "height": 2778,
+        "caption": "Challenge map"
+      }
+    ],
+    "overview": [
+      "Walkamile, or WAM, is a fitness app that gives everyday walking a goal. Users join a challenge, such as the trek to Everest Base Camp, and move along the route as they walk.",
+      "A dark interface keeps the focus on progress. The home screen shows the active challenge with its distance, time and days left, while the map view traces the route and marks each checkpoint along the way."
+    ],
+    "features": [
+      {
+        "title": "Walking challenges",
+        "description": "Time-limited challenges based on well-known routes, with a countdown of the days left."
+      },
+      {
+        "title": "Progress tracking",
+        "description": "Distance, active time and percentage completed appear on the home screen."
+      },
+      {
+        "title": "Route map",
+        "description": "The path of each challenge is drawn on a map."
+      },
+      {
+        "title": "Checkpoints",
+        "description": "Stops along the route are ticked off as the distance adds up."
+      },
+      {
+        "title": "Statistics and sharing",
+        "description": "A statistics tab and a share button sit alongside each challenge."
+      }
+    ]
+  },
+  {
     "id": "infinite-saudi",
     "title": "Infinite Saudi",
     "image": "/images/projects/infinite/banner.png",

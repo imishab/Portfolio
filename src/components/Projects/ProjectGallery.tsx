@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Maximize2 } from "lucide-react";
 import Lightbox from "yet-another-react-lightbox";
@@ -71,6 +71,15 @@ export default function ProjectGallery({ title, banner, screenshots }: Props) {
     setCurrent(Math.round(track.scrollLeft / slideWidth));
     setAtEnd(track.scrollLeft + track.clientWidth >= track.scrollWidth - 2);
   };
+
+  // Runs on load and on resize, so the next arrow hides when everything fits.
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const observer = new ResizeObserver(handleScroll);
+    observer.observe(track);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <>
