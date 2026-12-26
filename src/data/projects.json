@@ -199,6 +199,83 @@
     ]
   },
   {
+    "id": "indo-cockpit",
+    "title": "Indo Cockpit Aviation Academy",
+    "image": "/images/projects/indo/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A website for an aviation academy in Kozhikode, guiding students from choosing a course to sending an enquiry.",
+    "tags": ["Website"],
+    "url": "www.indocockpit.com",
+    "href": "https://indocockpit.com",
+    "comingSoon": false,
+    "category": "Education & Aviation",
+    "screenshots": [
+      {
+        "src": "/images/projects/indo/1.png",
+        "width": 2880,
+        "height": 1572,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/indo/2.png",
+        "width": 2880,
+        "height": 1370,
+        "caption": "About the academy"
+      },
+      {
+        "src": "/images/projects/indo/3.png",
+        "width": 2880,
+        "height": 1376,
+        "caption": "What the academy offers"
+      },
+      {
+        "src": "/images/projects/indo/4.png",
+        "width": 2880,
+        "height": 1348,
+        "caption": "Admission procedures"
+      },
+      {
+        "src": "/images/projects/indo/5.png",
+        "width": 2878,
+        "height": 1350,
+        "caption": "Courses"
+      },
+      {
+        "src": "/images/projects/indo/6.png",
+        "width": 2880,
+        "height": 1370,
+        "caption": "Contact and enquiry form"
+      }
+    ],
+    "overview": [
+      "Indo Cockpit Aviation Academy is a training institute in Kozhikode, Kerala, that prepares students for careers in aviation, hospitality and airport management.",
+      "The website helps students and graduates find the right course, understand how admission works and contact the academy. A black and gold look, glass-style cards and aviation imagery give it a premium feel, while short sections keep the information easy to scan."
+    ],
+    "features": [
+      {
+        "title": "Course comparison",
+        "description": "Three programmes shown side by side with their duration, eligibility, specialization and curriculum."
+      },
+      {
+        "title": "Admission steps",
+        "description": "A simple checklist that explains the assessment, the personal interview and loan assistance."
+      },
+      {
+        "title": "Placements",
+        "description": "A dedicated page for the academy's placement support, with a placement gallery."
+      },
+      {
+        "title": "Photo gallery",
+        "description": "Moments from training, events and academy life that open full screen with a tap."
+      },
+      {
+        "title": "Enquiry form",
+        "description": "Students can choose a course and send their details straight to the admissions team."
+      }
+    ]
+  },
+  {
     "id": "astramedicare",
     "title": "Astramedicare",
     "image": "/images/projects/astra.png",
