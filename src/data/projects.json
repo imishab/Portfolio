@@ -128,6 +128,77 @@
     ]
   },
   {
+    "id": "encore-design",
+    "title": "Encore Design",
+    "image": "/images/projects/encore/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A website for a Kerala interior design studio, showcasing its homes, workplaces and modular kitchens.",
+    "tags": ["Website"],
+    "url": "www.encoredesign.in",
+    "href": "https://encoredesign.in",
+    "comingSoon": false,
+    "category": "Interior Design",
+    "screenshots": [
+      {
+        "src": "/images/projects/encore/1.png",
+        "width": 2858,
+        "height": 1568,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/encore/2.png",
+        "width": 2876,
+        "height": 1392,
+        "caption": "Studio introduction"
+      },
+      {
+        "src": "/images/projects/encore/3.png",
+        "width": 2880,
+        "height": 1572,
+        "caption": "Interior design services"
+      },
+      {
+        "src": "/images/projects/encore/4.png",
+        "width": 2872,
+        "height": 1396,
+        "caption": "Book a call"
+      },
+      {
+        "src": "/images/projects/encore/5.png",
+        "width": 2878,
+        "height": 1410,
+        "caption": "Contact details and newsletter"
+      }
+    ],
+    "overview": [
+      "Encore Design is an interior design studio in Thalassery, Kannur, working on residential and commercial interiors, modular kitchens, custom furniture, architectural planning and turnkey projects.",
+      "The website lets the studio's spaces do the talking. Large interior photography, a deep navy and warm copper palette and smooth motion set the mood, while visitors can explore ideas room by room, browse finished work and ask for a free quote."
+    ],
+    "features": [
+      {
+        "title": "Room-by-room guides",
+        "description": "Dedicated pages for bedrooms, modular kitchens, wardrobes and living areas."
+      },
+      {
+        "title": "Modular kitchen explorer",
+        "description": "Six kitchen layouts explained with floor plans and the homes they suit, alongside shutter finishes."
+      },
+      {
+        "title": "Filterable portfolio",
+        "description": "Projects can be filtered by space, such as living, kitchens or commercial, and opened full screen."
+      },
+      {
+        "title": "Services in detail",
+        "description": "Six services, from residential interiors to turnkey contracting, each with a clear scope."
+      },
+      {
+        "title": "Quote and call requests",
+        "description": "\"Get a free quote\" and \"Book a call\" actions placed throughout the site."
+      }
+    ]
+  },
+  {
     "id": "astramedicare",
     "title": "Astramedicare",
     "image": "/images/projects/astra.png",
