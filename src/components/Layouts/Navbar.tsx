@@ -267,8 +267,8 @@ export default function Navbar() {
               </a>
             </li>
             <li className="group/menu-item ">
-              <a
-                href="contact.html"
+              <Link
+                href="contact"
                 className="group inline-flex w-full items-center gap-2 rounded-lg px-3 py-2 text-center text-base font-medium text-muted transition hover:bg-light hover:text-black"
               >
                 <svg
@@ -284,7 +284,7 @@ export default function Navbar() {
                   <path d="M6.667 7.5h6.666m-6.666 3.333h5M15 3.333a2.5 2.5 0 0 1 2.5 2.5V12.5A2.5 2.5 0 0 1 15 15h-4.167l-4.166 2.5V15H5a2.5 2.5 0 0 1-2.5-2.5V5.833a2.5 2.5 0 0 1 2.5-2.5h10Z" />
                 </svg>
                 <span>Contact</span>
-              </a>
+              </Link>
             </li>
           </ul>
           <div className="flex flex-col gap-3">
@@ -316,8 +316,8 @@ export default function Navbar() {
               </svg>
               <span>Change appearance</span>
             </button>
-            <a
-              href="contact.html"
+            <Link
+              href="contact"
               className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-dark px-6 py-4 text-center text-base font-semibold leading-tight text-white transition hover:bg-primary dark:bg-dark-2 dark:text-white dark:hover:bg-primary dark:hover:text-white"
             >
               <span>Let's Talk</span>
@@ -334,7 +334,7 @@ export default function Navbar() {
                 <path d="M17.5 11.667v-5h-5" />
                 <path d="m17.5 6.667-7.5 7.5-7.5-7.5" />
               </svg>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

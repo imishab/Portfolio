@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 export default function Contact() {
   return (
@@ -15,8 +16,8 @@ export default function Contact() {
         Let's👋 <br />
         Work Together
       </h2>
-      <a
-        href="contact.html"
+      <Link
+        href="contact"
         className="mt-6 inline-flex items-center justify-center gap-2 border-b text-center text-base text-primary transition hover:border-b-primary dark:border-b-muted dark:hover:border-b-primary"
       >
         <span>Let's Talk</span>
@@ -33,7 +34,7 @@ export default function Contact() {
           <path d="M17.5 11.667v-5h-5" />
           <path d="m17.5 6.667-7.5 7.5-7.5-7.5" />
         </svg>
-      </a>
+      </Link>
     </div>
   );
 }
