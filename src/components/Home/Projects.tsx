@@ -24,8 +24,8 @@ export default function Projects() {
         </Link>
       </div>
       {/* The list is absolute so it never adds height: on desktop the card
-          matches the columns beside it, on mobile it stays at 420px. */}
-      <div className="relative mt-6 h-[420px] lg:h-auto lg:min-h-[420px] lg:flex-1">
+          ends level with My Expert Area, on mobile it stays at 340px. */}
+      <div className="relative mt-6 h-[340px] lg:h-auto lg:flex-1">
         <div className="absolute inset-0 space-y-6 overflow-y-auto rounded-lg [scrollbar-width:thin]">
           {recentProjects.map((project) => (
             <Link
