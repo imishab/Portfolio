@@ -20,3 +20,9 @@ body {
         background-color: #fff !important;
     }
 }
+
+/* Stop the page scrolling behind the full-screen project gallery */
+.yarl__no_scroll body,
+body.yarl__no_scroll {
+    overflow: hidden !important;
+}

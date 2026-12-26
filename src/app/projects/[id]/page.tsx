@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import ProfileCard from "@/components/Home/ProfileCard";
+import ProjectGallery from "@/components/Projects/ProjectGallery";
 import projects from "@/data/projects.json";
 
 type Props = { params: Promise<{ id: string }> };
@@ -68,14 +68,15 @@ export default async function ProjectDetails({ params }: Props) {
           </a>
         </div>
 
-        <Image
-          src={project.image}
-          alt={`${project.title} preview`}
-          width={3776}
-          height={3776}
-          sizes="(min-width: 1024px) 60vw, 100vw"
-          loading="eager"
-          className="mt-8 h-auto w-full rounded-lg"
+        <ProjectGallery
+          title={project.title}
+          banner={{
+            src: project.image,
+            width: project.imageWidth,
+            height: project.imageHeight,
+            caption: project.title,
+          }}
+          screenshots={project.screenshots ?? []}
         />
 
         <dl className="mt-8 grid gap-6 rounded-lg bg-light p-6 sm:grid-cols-3">

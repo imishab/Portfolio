@@ -2,13 +2,47 @@
   {
     "id": "dripside",
     "title": "Dripside",
-    "image": "/images/projects/dripside-2.png",
+    "image": "/images/projects/dripside/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
     "description": "An artist-support platform enabling creators to sell their designs on customizable products like t-shirts.",
     "tags": ["Website"],
     "url": "www.dripside.in",
     "href": "https://www.dripside.in",
     "comingSoon": true,
     "category": "Fashion & E-commerce",
+    "screenshots": [
+      {
+        "src": "/images/projects/dripside/1.png",
+        "width": 2880,
+        "height": 1568,
+        "caption": "Artist dashboard"
+      },
+      {
+        "src": "/images/projects/dripside/2.png",
+        "width": 2878,
+        "height": 1564,
+        "caption": "Order management"
+      },
+      {
+        "src": "/images/projects/dripside/3.png",
+        "width": 2880,
+        "height": 1570,
+        "caption": "Home page"
+      },
+      {
+        "src": "/images/projects/dripside/4.png",
+        "width": 2880,
+        "height": 1570,
+        "caption": "Choosing a fit template"
+      },
+      {
+        "src": "/images/projects/dripside/5.png",
+        "width": 2880,
+        "height": 1572,
+        "caption": "Dripside design editor"
+      }
+    ],
     "overview": [
       "Dripside is a collaborative effort between the brand and artists, committed to supporting creative growth. Creators can put their designs on customizable products like t-shirts and sell them through the platform.",
       "The site pairs a bold, editorial storefront with a drag-and-drop design editor, bringing artists and the people who admire their work together in one place."
@@ -32,6 +66,8 @@
     "id": "astramedicare",
     "title": "Astramedicare",
     "image": "/images/projects/astra.png",
+    "imageWidth": 3776,
+    "imageHeight": 3776,
     "description": "Astra MediCare in Kozhikode is one of the leading businesses in the Dermatologists. Also known for...",
     "tags": ["Website"],
     "url": "www.atramedicare.in",
@@ -61,6 +97,8 @@
     "id": "forskor",
     "title": "Forskor Restaurent",
     "image": "/images/projects/forksor.png",
+    "imageWidth": 3776,
+    "imageHeight": 3776,
     "description": "Forskor Restaurant is a F&B-Casual Dining outlet located in the heart of the Bangalore city.",
     "tags": ["WebApp"],
     "url": "www.forksor.in",
@@ -90,6 +128,8 @@
     "id": "cospace",
     "title": "CoSpace",
     "image": "/images/projects/cospace.png",
+    "imageWidth": 3776,
+    "imageHeight": 3776,
     "description": "CoSpace is more than just a co-working platform; it's your one-stop destination for...",
     "tags": ["Website"],
     "url": "www.cospaceforyou.in",
