@@ -1115,6 +1115,77 @@
     ]
   },
   {
+    "id": "infinite-erp",
+    "title": "Infinite ERP",
+    "image": "/images/projects/infinite-erp/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "An internal AI-based ERP that automates sales, purchasing, inventory and reporting for Infinite Trading Company.",
+    "tags": ["WebApp"],
+    "url": "Internal company app",
+    "comingSoon": false,
+    "internal": true,
+    "category": "ERP & Automation",
+    "screenshots": [
+      {
+        "src": "/images/projects/infinite-erp/1.png",
+        "width": 2880,
+        "height": 1572,
+        "caption": "Dashboard"
+      },
+      {
+        "src": "/images/projects/infinite-erp/2.png",
+        "width": 2874,
+        "height": 1568,
+        "caption": "Quotes"
+      },
+      {
+        "src": "/images/projects/infinite-erp/3.png",
+        "width": 2880,
+        "height": 1800,
+        "caption": "Classic desktop view"
+      },
+      {
+        "src": "/images/projects/infinite-erp/4.webp",
+        "width": 2048,
+        "height": 1280,
+        "caption": "Quick create menu"
+      },
+      {
+        "src": "/images/projects/infinite-erp/5.webp",
+        "width": 2048,
+        "height": 1280,
+        "caption": "New quote"
+      }
+    ],
+    "overview": [
+      "Infinite ERP is the internal system Infinite Trading Company uses to run its daily business. It covers the full path of an order, from the first lead and quote to purchasing, delivery, invoicing and payment.",
+      "AI and automation are built in to cut down manual work. Staff can ask the company's AI assistant for ERP information in chat, while document numbers and follow-up documents can be created automatically. A classic desktop-style view gives the team a familiar way to open every module."
+    ],
+    "features": [
+      {
+        "title": "Sales workflow",
+        "description": "Leads, quotes, sales orders, delivery notes and invoices are managed in one connected flow."
+      },
+      {
+        "title": "AI assistant",
+        "description": "Ask for ERP information, such as the latest quote, directly in the company chat."
+      },
+      {
+        "title": "Automation",
+        "description": "Automatic document numbering, and retainer invoices that can be created straight from a quote."
+      },
+      {
+        "title": "Purchasing and inventory",
+        "description": "Vendors, purchase orders, bills, stock, transfers and shipments are tracked together."
+      },
+      {
+        "title": "Dashboard and reports",
+        "description": "Receivables, payables, sales targets and performance by salesperson at a glance."
+      }
+    ]
+  },
+  {
     "id": "infinite-saudi",
     "title": "Infinite Saudi",
     "image": "/images/projects/infinite/banner.png",
