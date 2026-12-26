@@ -424,6 +424,83 @@
     ]
   },
   {
+    "id": "flowflex",
+    "title": "FlowFlex AI",
+    "image": "/images/projects/flowflex/banner.png",
+    "imageWidth": 5363,
+    "imageHeight": 3766,
+    "description": "A WhatsApp platform for sales teams that brings every number, chat and automation into one dashboard.",
+    "tags": ["WebApp"],
+    "url": "flowflex.ai",
+    "href": "https://flowflex.ai",
+    "comingSoon": false,
+    "category": "SaaS & Automation",
+    "screenshots": [
+      {
+        "src": "/images/projects/flowflex/1.png",
+        "width": 2880,
+        "height": 1568,
+        "caption": "Dashboard overview"
+      },
+      {
+        "src": "/images/projects/flowflex/2.png",
+        "width": 2880,
+        "height": 1572,
+        "caption": "Integrations"
+      },
+      {
+        "src": "/images/projects/flowflex/3.png",
+        "width": 2880,
+        "height": 1544,
+        "caption": "Automation workers"
+      },
+      {
+        "src": "/images/projects/flowflex/4.png",
+        "width": 2870,
+        "height": 1570,
+        "caption": "Shared team inbox"
+      },
+      {
+        "src": "/images/projects/flowflex/5.png",
+        "width": 2870,
+        "height": 1568,
+        "caption": "Broadcasts"
+      },
+      {
+        "src": "/images/projects/flowflex/6.png",
+        "width": 2868,
+        "height": 1566,
+        "caption": "Sign-in page"
+      }
+    ],
+    "overview": [
+      "FlowFlex AI is a WhatsApp platform for sales teams. Salespeople keep their own numbers and the WhatsApp Business app, while every conversation appears in one dashboard that the company owns.",
+      "The product brings a shared inbox, broadcasts, automated flows and integrations together in a single workspace. A consistent sidebar, clear tables and a light, friendly purple theme keep a feature-rich tool easy to find your way around."
+    ],
+    "features": [
+      {
+        "title": "Shared inbox",
+        "description": "Conversations from every connected number in one place, with filters for assigned and unassigned chats."
+      },
+      {
+        "title": "Automation flows",
+        "description": "Workers run published flows when a matching message or event arrives, each with its own rules and schedule."
+      },
+      {
+        "title": "Broadcasts",
+        "description": "Targeted messages with delivery, read, reply and click tracking for each campaign."
+      },
+      {
+        "title": "Integrations",
+        "description": "Shopify and custom API connections that turn customer events into conversations."
+      },
+      {
+        "title": "Roles and branches",
+        "description": "Each person sees only the numbers assigned to them, while owners see every branch."
+      }
+    ]
+  },
+  {
     "id": "forskor",
     "title": "Forskor Restaurent",
     "image": "/images/projects/forksor.png",
