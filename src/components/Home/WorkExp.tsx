@@ -1,20 +1,22 @@
 import Image from "next/image";
 import workExperience from "@/data/Home/experience.json";
 
-// Duplicated for seamless infinite scroll
-const scrollItems = [...workExperience, ...workExperience];
-
 export default function WorkExp() {
   return (
-    <div className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow transition-shadow hover:shadow-lg dark:border-dark-2 dark:bg-black dark:shadow-dark dark:hover:shadow-dark/80">
+    <div className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow transition-shadow hover:shadow-lg dark:border-dark-2 dark:bg-black dark:shadow-dark dark:hover:shadow-dark/80">
       <h3 className="sticky top-0 z-10  bg-white px-6 py-4 text-xl font-semibold text-dark dark:border-dark-2 dark:bg-black dark:text-light md:text-2xl">
         Work Experience
       </h3>
-      <div className="relative max-h-[350px] overflow-hidden">
-        <div className="animate-work-exp-scroll flex flex-col gap-5 py-5 group-hover:[animation-play-state:paused]">
-          {scrollItems.map((item, index) => (
+      <div
+        tabIndex={0}
+        role="region"
+        aria-label="Work Experience"
+        className="relative max-h-[350px] overflow-y-auto"
+      >
+        <div className="flex flex-col gap-5 py-5">
+          {workExperience.map((item) => (
             <div
-              key={`${item.company}-${index}`}
+              key={item.company}
               className="flex min-h-[52px] shrink-0 items-center gap-6 px-6"
             >
               {/* Date column - fixed width for alignment */}
